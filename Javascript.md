@@ -50,3 +50,13 @@ Ambos de estos métodos son válidos para crear objetos:
 `let car = new Object();`
 
 `let car = {};`
+
+### Ejemplos
+
+```
+var ejemploObjeto = {
+key1: "valor",
+key2: "valor2
+key3: "valor3
+}
+```
