@@ -14,5 +14,36 @@ Relojes Inteligentes: Con la biblioteca PebbleJS, puedes usar JavaScript en relo
 ## Limitaciones de JavaScript
 * Complejidad: Para dominar un lenguaje como JavaScript, un programador debe tener un conocimiento muy profundo del lenguaje para poder escribir scripts avanzados.
 * Rendimiento: Pese a ser un lenguaje considerado ligero, JavaScript no proporciona el mismo nivel de rendimiento que otros lenguajes, ya que un programa complejo escrito en JS será más lento que otro en por ejemplo C++, aunque al ser utilizado principalmente para tareas sencillas en navegador, no hay perdida de rendimiento.
-* Riesgos de seguridad: JavaScript puede ser utilizado para inyectar código no proveniente de la pagina web en el navegador del visitante. 
+* Riesgos de seguridad: JavaScript puede ser utilizado para inyectar código no proveniente de la pagina web en el navegador del visitante.
 
+# Tipos de datos en JavaScript
+El último estándar ECMAScript define los tipos de datos primitivos (que no son objetos) y los complejos (objetos).
+
+## Tipos de Datos Primitivos
+* String: Los strings (o cadenas) son una lista de caracteres que conforman un texto.
+* Numero: Son números. Por la manera en que JS almacena los números no es necesario usar _int_, _float_, etc, para declarar diferentes valores numéricos.
+* Booleano: Solo pueden tener dos valores, verdadero o falso.
+* Null: Este tipo solo tiene el valor _null_.
+* Indefinido: Es una variable a la que no se le ha asignado un valor.
+* Simbolo: Asignan un identificador único a un objeto.
+
+### Ejemplos
+
+```
+var string = "Esto es un string"
+var number = 7
+var boolean = True
+var null = null
+var undefined;
+var Symbol = Symbol("identificador")
+```
+
+## Tipos de Datos No-Primitivos
+Objetos: Los objetos en JavaScript son estructuras para almacenar una cantidad de datos. Pueden crearse usando llaves {} o le palabra clave _new_. Entender los objetos es fundamental ya que prácticamente todo es un objeto en JS.
+
+### Creación de Objetos
+Ambos de estos métodos son válidos para crear objetos:
+
+`let car = new Object();`
+
+`let car = {};`
