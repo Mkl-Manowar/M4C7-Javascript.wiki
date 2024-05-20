@@ -55,7 +55,16 @@ Ambos de estos métodos son válidos para crear objetos:
 ```
 var nombreObjeto = {
 key1: "valor",
-key2: "valor2
+key2: "valor2,
 key3: "valor3
 }
+```
+## Strings en JavaScript
+Los **strings** o **datos de cadena** son secuencias de caracteres usadas para representar texto. Se utilizan entre comillas (‘ ‘) o comillas dobles(” “) y utilizan varios métodos para manipular el texto.
+
+Partiendo de este ejemplo:
+
+```
+var ejemplo = "Estoy aprendiendo Javascript";
+
 ```
