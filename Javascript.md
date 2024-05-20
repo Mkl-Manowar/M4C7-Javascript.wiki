@@ -28,6 +28,9 @@ El último estándar ECMAScript define los tipos de datos primitivos (que no son
 * Simbolo: Asignan un identificador único a un objeto.
 
 ### Ejemplos
+Para declarar una variable hay que poner _var_ seguido del nombre de la variable, seguido del signo igual(=) y el valor de esta. JavaScript puede detectar automáticamente el tipo de dato que has ingresado por lo que no es necesario una sintaxis especifica para cada uno.
+
+`var + nombreDeLaVariable = valor`
 
 ```
 var string = "Esto es un string"
