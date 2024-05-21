@@ -59,20 +59,21 @@ key2: "valor2,
 key3: "valor3
 }
 ```
-## Strings en JavaScript
+#  Strings en JavaScript
 Los **strings** o **datos de cadena** son secuencias de caracteres usadas para representar texto. Se utilizan entre comillas (‘ ‘) o comillas dobles(” “) y utilizan varios métodos para manipular el texto.
 
 Partiendo de este ejemplo:
 
 ```
 let ejemplo = "Estoy aprendiendo Javascript";
-
 ```
+Veremos varios métodos que nos servirán para transformar el string de ejemplo de varias maneras.
 
-### Métodos de Strings 
+## Métodos de Strings 
 Estos son algunos de los métodos que podemos usar para transformar un string:
 
-Slice(): Este método te permite cortar una parte que puedes definir con un indice inicial y un indice final y te devuelve una nueva cadena.
+### Slice()
+Slice(): Este método te permite cortar una parte que puedes definir con un índice inicial(recordando que el índice empieza en 0) y un índice final y te devuelve una nueva cadena.
 
 ```
 let ejemplo = "Estoy aprendiendo Javascript";
@@ -93,5 +94,49 @@ Javascript
 
 ```
 
+### Replace()
+Replace(): Este método reemplaza una parte de la cadena con otra, dejando la original intacta.
 
+```
+let ejemplo = "Estoy aprendiendo Javascript";
 
+let newString = ejemplo.replace("Javascript", "Python");
+
+console.log(newString);
+
+Output
+
+Estoy aprendiendo Python
+```
+### toLowerCase() y toUpperCase()
+toLowerCase(): Cambia todos los caracteres a minúsculas.
+toUpperCase(); Hace lo mismo pero a mayúsculas.
+
+```
+let ejemplo = "Estoy aprendiendo Javascript";
+
+console.log(ejemplo.toLowerCase());
+
+Output
+
+estoy aprendiendo javascript
+```
+
+### Concat()
+Concat(): Combina dos strings y devuelve una nueva combinada.
+
+```
+let ejemplo = "Estoy aprendiendo Javascript";
+
+let newString = " y es muy divertido!"
+
+console.log(ejemplo.concat(newString));
+
+Output
+
+Estoy aprendiendo Python y es muy divertido!
+```
+
+Esto son solo algunos ejemplos de los varios métodos que hay disponibles, puedes aprender más sobre ellos en este [enlace.](https://www.w3schools.com/js/js_string_methods.asp)
+
+# Condicionales
