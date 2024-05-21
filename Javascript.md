@@ -65,6 +65,33 @@ Los **strings** o **datos de cadena** son secuencias de caracteres usadas para r
 Partiendo de este ejemplo:
 
 ```
-var ejemplo = "Estoy aprendiendo Javascript";
+let ejemplo = "Estoy aprendiendo Javascript";
 
 ```
+
+### Métodos de Strings 
+Estos son algunos de los métodos que podemos usar para transformar un string:
+
+Slice(): Este método te permite cortar una parte que puedes definir con un indice inicial y un indice final y te devuelve una nueva cadena.
+
+```
+let ejemplo = "Estoy aprendiendo Javascript";
+
+let corteUno = ejemplo.slice(0,5);
+let corteDos = ejemplo.slice(6,17);
+let corteTres = ejemplo.slice(18,-1);
+
+console.log(corteUno);
+console.log(corteDos);
+console.log(corteTres);
+
+Output
+
+Estoy
+aprendiendo
+Javascript
+
+```
+
+
+
