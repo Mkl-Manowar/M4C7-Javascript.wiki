@@ -140,3 +140,5 @@ Estoy aprendiendo Python y es muy divertido!
 Esto son solo algunos ejemplos de los varios métodos que hay disponibles, puedes aprender más sobre ellos en este [enlace.](https://www.w3schools.com/js/js_string_methods.asp)
 
 # Condicionales
+
+Los condicionales nos permiten ejecutar bloques de código dependiendo de si se cumplen ciertas condiciones o no. Si una condición se cumple, se ejecutara un bloque de código, si no se cumple se ejecutara otro.
