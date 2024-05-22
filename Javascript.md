@@ -259,3 +259,29 @@ Output
 * Solo se puede acceder a la función una vez definida
 
 # La palabra clave _This_ en JavaScript
+La palabra clave **this** se refiere a un objeto. El objeto al que se refiere variara dependiendo de como y donde se use **this**.
+
+* En un método, **this** hace referencia al _objeto_.
+* Por si solo, **this** se refiere al _objeto global_. En una ventana de navegador hará referencia a el _objeto ventana_.
+* En una función, **this** se refiere al _objeto global_ y si es una función en modo estricto **this** es _indefinido_.
+* En un evento, **this** hace referencia al _elemento_ que recibe ese evento.
+
+
+En el siguiente ejemplo usaremos **this** para acceder a las propiedades del objeto.
+
+```
+let persona = {
+    nombre: "Mikel",
+    apellido: "Chaparro",
+    nombreCompleto : function() {
+        return this.nombre + " " + this.apellido;
+    }
+};
+
+console.log(persona.nombreCompleto());
+
+Output
+Mikel Chaparro
+```
+
+En este caso, this hace referencia al objeto "persona" y siempre apuntara al valor que tenga el parámetro del objeto al que hace referencia.
