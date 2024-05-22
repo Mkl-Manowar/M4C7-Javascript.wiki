@@ -140,5 +140,55 @@ Estoy aprendiendo Python y es muy divertido!
 Esto son solo algunos ejemplos de los varios métodos que hay disponibles, puedes aprender más sobre ellos en este [enlace.](https://www.w3schools.com/js/js_string_methods.asp)
 
 # Condicionales
-
+## ¿Qué son?
 Los condicionales nos permiten ejecutar bloques de código dependiendo de si se cumplen ciertas condiciones o no. Si una condición se cumple, se ejecutara un bloque de código, si no se cumple se ejecutara otro.
+
+## Tipos de Condicionales en JavaScript
+
+Hay varios métodos que se pueden utilizar para declarar condicionales en JavaScript.
+
+### if
+La declaración _if_ ejecuta un bloque de código si una condición especifica es verdadera.
+
+```
+let edad = 27;
+
+if (edad < 18) {
+    console.log("No tienes edad suficiente para conducir");
+}
+
+Output
+No tienes edad suficiente para conducir
+```
+
+### if-else
+En la declaración _if-else_ realizara una acción para una condición especifica. Si la condición de _if _no es verdadera, se realizara lo que haya en la declaración _else_.
+
+```
+let edad = 14;
+
+if (edad >= 18) {
+    console.log("Tienes edad suficiente para conducir");
+} else {
+    console.log("No tienes edad suficiente para conducir";
+
+Output
+No tienes edad suficiente para conducir
+```
+
+### else-if
+La declaración else if te permite manejar múltiples condiciones y resultados basado en si son verdaderas o falsas.
+
+```
+let edad = 17;
+
+if (edad < 16) {
+    console.log("No tienes edad suficiente edad para conducir");
+} else if (edad < 18 {
+    console.log("Puedes conducir con la autorización de un adulto";
+} else {
+    console.log("Puedes conducir")
+
+Output
+Puedes conducir con la autorización de un adulto
+```
