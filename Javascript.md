@@ -192,3 +192,70 @@ if (edad < 16) {
 Output
 Puedes conducir con la autorización de un adulto
 ```
+
+## Operador ternario
+### ¿Que es?
+El operador ternario es una forma de expresar las declaraciones condicionales de forma más compacta. En lugar de usar `if-else` usaremos la el simbolo `?`.
+
+La sintaxis del operador ternario es la siguiente `condición ? valor si verdadero : valor si falso`
+
+Ejemplo:
+```
+let edad = 19;
+
+var resultado = (edad < 18) ? console.log("No tienes edad suficiente para conducir") : console.log("Tienes edad suficiente para conducir");
+
+console.log(resultado);
+
+Output
+Tienes edad suficiente para conducir
+```
+
+# Declaración de Funciones y Expresión de Funciones
+
+Las funciones en JavaScript nos permiten llevar a cabo un conjunto de cálculos o acciones. En este apartado veremos la diferencia entre la **expresión** de funciones y la **declaración o definición** de funciones.
+
+## Declaración de funciones
+Una declaración de función, también conocida como definición de función, declara una función con la palabra clave función. La declaración de función debe tener un nombre. No requiere que se le asigne una variable ya que funcionan por su cuenta y son ejecutadas antes que cualquier otro bloque de código. La función puede accederse antes y después de la definición.
+
+Syntaxis
+```
+function ejemploFuncion(x, y) {
+    console.log( x + y);
+
+var resultado = ejemploFuncion(3, 5);
+console.log(resultado);
+
+Output
+8
+```
+
+## Expresión de funciones
+Es similar a la declaración de función, pero no hace falta darle nombre, además pueden almacenarse en variables. Las expresiones de funciones se cargan y ejecutan solo cuando se alcanza esa línea de código y solo puede accederse después de la definición de la función.
+
+Syntaxis
+```
+let suma = function (x, y) {
+    console.log(x + y);
+
+let resultado = suma(3, 3);
+console.log(resultado);
+
+Output
+6
+```
+
+## Diferencias principales entre Declaración y Expresión de Funciones
+### Declaración de Funciones
+* La función debe tener nombre
+* No requiere que se le asigne una variable
+* El código se ejecuta antes que el resto
+* Puedes acceder a la función antes y después de declararla
+
+### Expresión de funciones
+* No necesitan nombre
+* Se pueden almacenar en una variable
+* Se cargan y ejecutan solo cuando el interprete del programa llega a esa línea de código
+* Solo se puede acceder a la función una vez definida
+
+# La palabra clave _This_ en JavaScript
