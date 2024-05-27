@@ -368,8 +368,8 @@ El orden de prioridad de this es el sigiente:
 
 Para determinar a que hace referencia **this** hazte estas preguntas.
 
-Está **this** siendo utilizado en una función invocada usando bind()?
-Está **this** siendo utilizado en una función invocada usando apply()?
-Está **this** siendo utilizado en una función invocada usando call()?
-Está **this** siendo utilizado en una función en un objeto(método)?
-Está **this** siendo utilizado en una función de alcance global ?
+* Está **this** siendo utilizado en una función invocada usando bind()?
+* Está **this** siendo utilizado en una función invocada usando apply()?
+* Está **this** siendo utilizado en una función invocada usando call()?
+* Está **this** siendo utilizado en una función en un objeto(método)?
+* Está **this** siendo utilizado en una función de alcance global ?
