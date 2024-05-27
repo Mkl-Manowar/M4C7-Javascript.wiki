@@ -193,13 +193,13 @@ Output
 Puedes conducir con la autorización de un adulto
 ```
 
-## Operador ternario
-### ¿Que es?
+# Operador ternario
+## ¿Que es?
 El operador ternario es una forma de expresar las declaraciones condicionales de forma más compacta. En lugar de usar `if-else` usaremos la el simbolo `?`.
 
 La sintaxis del operador ternario es la siguiente `condición ? valor si verdadero : valor si falso`
 
-Ejemplo:
+### Ejemplo:
 ```
 let edad = 19;
 
@@ -210,6 +210,25 @@ console.log(resultado);
 Output
 Tienes edad suficiente para conducir
 ```
+## Operador ternario anidado
+Si en lugar de hacer una simple operación binaria, queremos usar el operador ternario para realizar condicionales más complejos, podemos utilizar operadores ternarios anidados.
+Hemos de tener en cuenta que hacer esto complicara el código haciéndolo más difícil de leer, por lo que no es muy recomendable.
+
+```
+let edad = 17;
+
+var resultado = (edad < 16) 
+? console.log("No tienes edad suficiente para conducir") 
+: (edad >= 18)
+? console.log("Puedes conducir")
+: console.log("Puedes conducir con la autorización de un adulto")
+
+console.log(resultado);
+
+Output
+Puedes conducir con la autorización de un adulto
+```
+Puedes utilizar cuantos operadores ternarios quieras, pero es una practica recomendable usarlos solo para operaciones binarias para no complicar el código inecesariamente.
 
 # Declaración de Funciones y Expresión de Funciones
 
