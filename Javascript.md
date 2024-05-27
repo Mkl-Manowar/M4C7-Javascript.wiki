@@ -285,7 +285,7 @@ La palabra clave **this** se refiere a un objeto. El objeto al que se refiere va
 * En una función, **this** se refiere al _objeto global_ y si es una función en modo estricto **this** es _indefinido_.
 * En un evento, **this** hace referencia al _elemento_ que recibe ese evento.
 
-
+## This en objetos
 En el siguiente ejemplo usaremos **this** para acceder a las propiedades del objeto.
 
 ```
@@ -303,4 +303,73 @@ Output
 Mikel Chaparro
 ```
 
-En este caso, this hace referencia al objeto "persona" y siempre apuntara al valor que tenga el parámetro del objeto al que hace referencia.
+En este caso, **this** hace referencia al objeto "persona" y siempre apuntara al valor que tenga el parámetro del objeto al que hace referencia.
+## Call() y Apply()
+
+Podemos utilizar los métodos _call()_ y _apply()_ para llamar un método de un objeto con otro objeto como argumento.
+
+```
+let persona = {
+  nombreCompleto: function() {
+    return this.nombre + " " + this.apellido;
+  }
+}
+
+let persona2 = {
+  nombre: "Mark",
+  apellido: "Hamill",
+}
+
+var resultado = persona.nombreCompleto.call(persona2);
+
+console.log(resultado)
+
+Output
+Mark Hamill
+```
+
+En este ejemplo hemos utilizado el método _call()_ para que persona utilice persona2 como argumento
+
+## Bind()
+
+Usando el método _bind()_ un objeto puede tomar prestado un método de otro objeto.
+
+```
+let persona = {
+  nombre: "Mark",
+  apellido: "Hamill",
+  nombreCompleto: function() {
+    return this.nombre + " " + this.apellido;
+  }
+}
+
+let admin = {
+  nombre: "Mark",
+  apellido: "Hamill",}
+
+let nombreAdmin = persona.nombreCompleto.bind(admin)
+
+console.log(nombreAdmin());
+
+Output
+Mark Hamill
+```
+
+En este ejemplo, usamos _bind()_ para tomar prestado el método nombreCompleto de persona y usarlo en el objeto admin para despues imprimirlo en la consola.
+
+## Orden de precedencia de This
+
+El orden de prioridad de this es el sigiente:
+
+1. bind()
+1. apply() h call()
+1. Método de un objeto
+1. Global
+
+Para determinar a que hace referencia **this** hazte estas preguntas.
+
+Está **this** siendo utilizado en una función invocada usando bind()?
+Está **this** siendo utilizado en una función invocada usando apply()?
+Está **this** siendo utilizado en una función invocada usando call()?
+Está **this** siendo utilizado en una función en un objeto(método)?
+Está **this** siendo utilizado en una función de alcance global ?
